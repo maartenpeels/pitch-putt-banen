@@ -39,6 +39,8 @@ class CheckTest(unittest.TestCase):
             course(id=100_000),
             course(name=""),
             course(name=" Baan"),
+            course(name="Baan\n::warning::"),
+            course(name="B" * 101),
             course(name=None),
             course(holes="18"),
             course(holes=27),

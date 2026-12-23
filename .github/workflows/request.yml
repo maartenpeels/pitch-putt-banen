@@ -1,0 +1,36 @@
+name: Aanvragen verwerken
+
+on:
+  issues:
+    types: [opened, edited, reopened]
+  # Na elke wijziging krijgen de open aanvragen het volgende vrije nummer.
+  push:
+    branches: [main]
+    paths: [courses.json]
+
+permissions:
+  contents: write
+  issues: write
+
+# Eén tegelijk, omdat aanvragen elkaars nummer zouden kunnen krijgen.
+concurrency:
+  group: requests
+  queue: max
+
+jobs:
+  prepare:
+    name: Wijziging klaarzetten
+    if: github.event_name == 'push' || contains(github.event.issue.labels.*.name, 'nieuwe baan')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python3 request.py $ISSUE
+        env:
+          GH_TOKEN: ${{ github.token }}
+          # Alleen het nummer, nooit de tekst van het issue.
+          ISSUE: ${{ github.event.issue.number }}

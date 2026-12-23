@@ -35,6 +35,16 @@ GitHub controleert het bestand. Klopt alles, dan staat het binnen enkele minuten
 | `closed` | `true` als de baan voorgoed dicht is. Niet voor een winterstop |
 | `landscape` | Mag weg blijven. Kiest zelf lagen van het getekende landschap, zoals `{ "background": "dunes", "water": true }`. De keuzes staan in [check.py](check.py) |
 
+## Aanvragen van anderen
+
+Iedereen kan een baan aanvragen met [het formulier](https://github.com/maartenpeels/pitch-putt-banen/issues/new?template=nieuwe-baan.yml).
+
+1. GitHub controleert de aanvraag, geeft de baan het volgende vrije nummer en zet de wijziging klaar op een eigen branch. In een reactie staat wat er mist, of een link naar de wijziging.
+2. Kijk de gegevens na op de website van de baan. Klopt er iets niet, pas dan de aanvraag aan. De wijziging wordt daarna opnieuw gemaakt.
+3. Volg de link, kies "Create pull request" en daarna "Merge". Pas dan komt de baan online.
+
+Er komt nooit iets online zonder die laatste stap. Na elke wijziging van de lijst krijgen de aanvragen die nog open staan vanzelf een nieuw nummer.
+
 ## Regels
 
 - **Een nummer hoort voor altijd bij dezelfde baan.** De rondes van spelers verwijzen ernaar.

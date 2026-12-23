@@ -1,0 +1,74 @@
+name: Nieuwe baan
+description: Een Nederlandse par 3-baan van 9 of 18 holes die nog niet in de app staat
+title: "Nieuwe baan"
+labels: ["nieuwe baan"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Dit formulier is openbaar. Vul alleen gegevens van de baan in, geen persoonlijke gegevens.
+        Na het insturen zie je hieronder of alles klopt. De baan komt in de app als de maker hem goedkeurt.
+  - type: input
+    id: name
+    attributes:
+      label: Naam van de baan
+    validations:
+      required: true
+  - type: input
+    id: city
+    attributes:
+      label: Plaats
+    validations:
+      required: true
+  - type: dropdown
+    id: holes
+    attributes:
+      label: Aantal holes
+      options: ["9", "18"]
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Soort baan
+      options:
+        - Pitch & putt
+        - Shortgolf
+        - Par 3-baan van een golfclub
+    validations:
+      required: true
+  - type: dropdown
+    id: access
+    attributes:
+      label: Wat heb je nodig om er te spelen?
+      options:
+        - Niets, of dat weet ik niet
+        - Baanpermissie
+        - Handicap 54
+    validations:
+      required: true
+  - type: input
+    id: website
+    attributes:
+      label: Website
+      description: Om de gegevens na te kijken. Komt niet in de app.
+      placeholder: https://
+    validations:
+      required: true
+  - type: input
+    id: street
+    attributes:
+      label: Straat en huisnummer
+  - type: input
+    id: postalCode
+    attributes:
+      label: Postcode
+      placeholder: 1234 AB
+  - type: input
+    id: phone
+    attributes:
+      label: Telefoonnummer van de baan
+  - type: input
+    id: email
+    attributes:
+      label: E-mailadres van de baan

@@ -76,6 +76,8 @@ def _is_text(value, pattern=r".+"):
     return (
         isinstance(value, str)
         and value == value.strip()
+        and value.isprintable()
+        and len(value) <= 100
         and re.fullmatch(pattern, value) is not None
     )
 
@@ -90,7 +92,7 @@ def _check_course(course, label):
     if not _is_id(course.get("id")):
         yield f'{label}: "id" moet een heel getal van 1 tot en met {HIGHEST_ID} zijn.'
     if not _is_text(course.get("name")):
-        yield f'{label}: "name" ontbreekt, is leeg of heeft spaties aan het begin of eind.'
+        yield f'{label}: "name" ontbreekt, is te lang of heeft spaties aan het begin of eind.'
     if type(course.get("holes")) is not int or course["holes"] not in (9, 18):
         yield f'{label}: "holes" moet 9 of 18 zijn, zonder aanhalingstekens.'
     if type(course.get("closed", False)) is not bool:
@@ -176,9 +178,13 @@ def get_published(url):
         raise
 
 
+def to_text(data):
+    return json.dumps(data, ensure_ascii=False, indent=2) + "\n"
+
+
 def build(data, now):
     updated = now.strftime("%Y-%m-%dT%H:%M:%SZ")
-    return json.dumps({"updated": updated, **data}, ensure_ascii=False, indent=2) + "\n"
+    return to_text({"updated": updated, **data})
 
 
 def main():
@@ -199,7 +205,7 @@ def main():
     if problems:
         for problem in problems:
             # Zo laat GitHub de fout bovenaan het overzicht en in de mail zien.
-            print(f"::error file=courses.json::{problem}")
+            print("::error file=courses.json::" + " ".join(problem.split()))
         sys.exit(1)
 
     print(f"{len(data['courses'])} banen, alles klopt.")
