@@ -1,9 +1,9 @@
-name: Aanvragen verwerken
+name: Prepare requests
 
 on:
   issues:
     types: [opened, edited, reopened]
-  # Na elke wijziging krijgen de open aanvragen het volgende vrije nummer.
+  # After every change, the open requests get the next free id.
   push:
     branches: [main]
     paths: [courses.json]
@@ -12,15 +12,15 @@ permissions:
   contents: write
   issues: write
 
-# Eén tegelijk, omdat aanvragen elkaars nummer zouden kunnen krijgen.
+# One at a time, because they update the same comments and branches.
 concurrency:
   group: requests
   queue: max
 
 jobs:
   prepare:
-    name: Wijziging klaarzetten
-    if: github.event_name == 'push' || contains(github.event.issue.labels.*.name, 'nieuwe baan')
+    name: Prepare the change
+    if: github.event_name == 'push' || contains(github.event.issue.labels.*.name, 'new course')
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
@@ -32,5 +32,5 @@ jobs:
           python3 request.py $ISSUE
         env:
           GH_TOKEN: ${{ github.token }}
-          # Alleen het nummer, nooit de tekst van het issue.
+          # Only the number, never the text of the issue.
           ISSUE: ${{ github.event.issue.number }}

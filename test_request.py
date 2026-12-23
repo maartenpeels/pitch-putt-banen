@@ -3,43 +3,43 @@ import unittest
 import check
 import request
 
-BODY = """### Naam van de baan
+BODY = """### Name of the course
 
-Voorbeeldbaan
+Example Course
 
-### Plaats
+### Town
 
-Voorbeeld
+Example
 
-### Aantal holes
+### Number of holes
 
 9
 
-### Soort baan
+### Kind of course
 
-Par 3-baan van een golfclub
+Par 3 course of a golf club
 
-### Wat heb je nodig om er te spelen?
+### What do you need to play there?
 
-Baanpermissie
+Course permit (baanpermissie)
 
 ### Website
 
-https://voorbeeld.nl
+https://example.com
 
-### Straat en huisnummer
+### Street and number
 
 Dorpsstraat 1
 
-### Postcode
+### Postal code
 
 1234ab
 
-### Telefoonnummer van de baan
+### Phone number of the course
 
 _No response_
 
-### E-mailadres van de baan
+### Email address of the course
 
 _No response_
 """
@@ -55,23 +55,23 @@ class RequestTest(unittest.TestCase):
         self.assertEqual(
             parsed,
             {
-                "name": "Voorbeeldbaan",
+                "name": "Example Course",
                 "holes": 9,
                 "kind": "par3",
                 "access": "permit",
                 "street": "Dorpsstraat 1",
                 "postalCode": "1234 AB",
-                "city": "Voorbeeld",
+                "city": "Example",
             },
         )
         self.assertEqual(check.check({"courses": [{"id": 1, **parsed}]}), [])
 
     def test_unknown_access_is_left_out(self):
-        parsed = request.parse(BODY.replace("Baanpermissie", "Niets, of dat weet ik niet"))
+        parsed = request.parse(BODY.replace("Course permit (baanpermissie)", "Nothing, or I don't know"))
         self.assertNotIn("access", parsed)
 
     def test_the_form_has_the_same_questions_and_answers(self):
-        form = check.SOURCE.with_name(".github") / "ISSUE_TEMPLATE" / "nieuwe-baan.yml"
+        form = check.SOURCE.with_name(".github") / "ISSUE_TEMPLATE" / "new-course.yml"
         text = form.read_text(encoding="utf-8")
         for question in request.QUESTIONS:
             self.assertIn(f"label: {question}\n", text)
@@ -80,16 +80,16 @@ class RequestTest(unittest.TestCase):
                 self.assertIn(f"- {answer}\n", text)
 
     def test_other_text_never_passes_the_check(self):
-        for body in ["", "Hallo", BODY.replace("Voorbeeldbaan", "Een\nTwee"),
+        for body in ["", "Hello", BODY.replace("Example Course", "One\nTwo"),
                      BODY.replace("\n9\n", "\n12\n"),
-                     BODY.replace("Par 3-baan van een golfclub", "Minigolf")]:
+                     BODY.replace("Par 3 course of a golf club", "Miniature golf")]:
             with self.subTest(body):
                 self.assertTrue(check.check({"courses": [{"id": 1, **request.parse(body)}]}))
 
     def test_the_next_number_and_courses_that_look_the_same(self):
         courses = [
-            course(3, "De Voorbeeldbaan"),
-            course(1, "Anders", postalCode="1234 AB"),
+            course(3, "The Example Course"),
+            course(1, "Other", postalCode="1234 AB"),
             course(2, "Texel"),
         ]
         self.assertEqual(request.next_id(courses), 4)
@@ -97,7 +97,7 @@ class RequestTest(unittest.TestCase):
         self.assertEqual([c["id"] for c in found], [3, 1])
 
     def test_text_in_a_comment_stays_text(self):
-        self.assertEqual(request.code("`@iemand`\n# kop"), "`@iemand # kop`")
+        self.assertEqual(request.code("`@someone`\n# title"), "`@someone # title`")
 
 
 if __name__ == "__main__":

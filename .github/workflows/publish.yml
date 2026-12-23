@@ -1,4 +1,4 @@
-name: Banen controleren en publiceren
+name: Check and publish the courses
 
 on:
   push:
@@ -11,7 +11,7 @@ permissions:
 
 jobs:
   check:
-    name: Controleren
+    name: Check
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
@@ -21,7 +21,7 @@ jobs:
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
 
   publish:
-    name: Publiceren
+    name: Publish
     needs: check
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest

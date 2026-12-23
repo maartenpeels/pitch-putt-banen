@@ -4,7 +4,7 @@ from datetime import datetime, timezone
 import check
 
 
-def course(id=1, name="Baan", holes=18, **other):
+def course(id=1, name="Course", holes=18, **other):
     return {"id": id, "name": name, "holes": holes, "kind": "par3", **other}
 
 
@@ -19,7 +19,7 @@ class CheckTest(unittest.TestCase):
 
     def test_optional_fields(self):
         full = course(
-            sortName="Baan",
+            sortName="Course",
             street="Dorpsstraat 1",
             postalCode="1234 AB",
             city="Voorbeeld",
@@ -38,8 +38,8 @@ class CheckTest(unittest.TestCase):
             course(id=0),
             course(id=100_000),
             course(name=""),
-            course(name=" Baan"),
-            course(name="Baan\n::warning::"),
+            course(name=" Course"),
+            course(name="Course\n::warning::"),
             course(name="B" * 101),
             course(name=None),
             course(holes="18"),
@@ -50,28 +50,28 @@ class CheckTest(unittest.TestCase):
             course(postalCode="1234AB"),
             course(tel="0123-456789"),
             course(kind="golf"),
-            {"id": 1, "name": "Baan", "holes": 9},
+            {"id": 1, "name": "Course", "holes": 9},
             course(access="free"),
             course(landscape="dunes"),
             course(landscape={"background": "sea"}),
             course(landscape={"water": 0}),
             course(landscape={"water": "true"}),
             course(landscape={"sky": "blue"}),
-            "Baan",
+            "Course",
         ]:
             with self.subTest(mistake):
                 self.assertEqual(len(problems(mistake)), 1)
 
     def test_a_used_number_names_the_next_free_one(self):
         [problem] = problems(course(1, "A"), course(1, "B"), course(7, "C"))
-        self.assertIn("nummer 1 is al van A. Neem 8.", problem)
+        self.assertIn("id 1 already belongs to A. Use 8.", problem)
 
     def test_a_name_can_be_used_once(self):
-        self.assertEqual(len(problems(course(1, "Baan"), course(2, "baan"))), 1)
+        self.assertEqual(len(problems(course(1, "Course"), course(2, "course"))), 1)
 
     def test_a_published_course_cannot_disappear(self):
         [problem] = problems(course(1, "A"), published=[course(1, "A"), course(2, "B")])
-        self.assertIn("B (nummer 2) is verdwenen", problem)
+        self.assertIn("B (id 2) is gone", problem)
 
     def test_unreadable_files(self):
         for text in ["", "[]", '{"courses": {}}', '{"courses": [{"id": 1,}]}',

@@ -1,49 +1,47 @@
-name: Nieuwe baan
-description: Een Nederlandse par 3-baan van 9 of 18 holes die nog niet in de app staat
-title: "Nieuwe baan"
-labels: ["nieuwe baan"]
+name: New course
+description: A Dutch par 3 course with 9 or 18 holes that is not in the app yet
+title: "New course"
+labels: ["new course"]
 body:
   - type: markdown
     attributes:
-      value: |
-        Dit formulier is openbaar. Vul alleen gegevens van de baan in, geen persoonlijke gegevens.
-        Na het insturen zie je hieronder of alles klopt. De baan komt in de app als de maker hem goedkeurt.
+      value: This form is public. Only fill in details of the course, no personal details.
   - type: input
     id: name
     attributes:
-      label: Naam van de baan
+      label: Name of the course
     validations:
       required: true
   - type: input
     id: city
     attributes:
-      label: Plaats
+      label: Town
     validations:
       required: true
   - type: dropdown
     id: holes
     attributes:
-      label: Aantal holes
+      label: Number of holes
       options: ["9", "18"]
     validations:
       required: true
   - type: dropdown
     id: kind
     attributes:
-      label: Soort baan
+      label: Kind of course
       options:
         - Pitch & putt
-        - Shortgolf
-        - Par 3-baan van een golfclub
+        - Short golf
+        - Par 3 course of a golf club
     validations:
       required: true
   - type: dropdown
     id: access
     attributes:
-      label: Wat heb je nodig om er te spelen?
+      label: What do you need to play there?
       options:
-        - Niets, of dat weet ik niet
-        - Baanpermissie
+        - Nothing, or I don't know
+        - Course permit (baanpermissie)
         - Handicap 54
     validations:
       required: true
@@ -51,24 +49,24 @@ body:
     id: website
     attributes:
       label: Website
-      description: Om de gegevens na te kijken. Komt niet in de app.
+      description: Used to check the details. It is not shown in the app.
       placeholder: https://
     validations:
       required: true
   - type: input
     id: street
     attributes:
-      label: Straat en huisnummer
+      label: Street and number
   - type: input
     id: postalCode
     attributes:
-      label: Postcode
+      label: Postal code
       placeholder: 1234 AB
   - type: input
     id: phone
     attributes:
-      label: Telefoonnummer van de baan
+      label: Phone number of the course
   - type: input
     id: email
     attributes:
-      label: E-mailadres van de baan
+      label: Email address of the course

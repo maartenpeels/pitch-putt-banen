@@ -1,10 +1,10 @@
-"""Maakt van een aanvraag (een issue) een wijziging die klaarstaat op een branch.
+"""Turns a request (an issue) into a change that is ready on a branch.
 
-python3 request.py 12    aanvraag 12
-python3 request.py       alle open aanvragen, opnieuw op basis van main
+python3 request.py 12    request 12
+python3 request.py       all open requests, again on top of main
 
-Iedereen kan een issue maken. De tekst ervan is dus niet te vertrouwen: hij gaat
-nooit naar een shell, en komt alleen in het bestand als check.py hem goedkeurt.
+Anyone can open an issue, so its text cannot be trusted: it never goes to a
+shell, and only gets into the file if check.py accepts it.
 """
 
 import difflib
@@ -17,39 +17,39 @@ from urllib.parse import urlencode
 import check
 
 REPOSITORY = "maartenpeels/pitch-putt-banen"
-LABEL = "nieuwe baan"
-# Staat onzichtbaar in de reactie, om die later terug te vinden en bij te werken.
-MARKER = "<!-- aanvraag -->"
+LABEL = "new course"
+# Invisible in the comment, to find and update it later.
+MARKER = "<!-- request -->"
 BOT = "github-actions[bot]"
 
 QUESTIONS = {
-    "Naam van de baan": "name",
-    "Aantal holes": "holes",
-    "Soort baan": "kind",
-    "Wat heb je nodig om er te spelen?": "access",
-    "Straat en huisnummer": "street",
-    "Postcode": "postalCode",
-    "Plaats": "city",
-    "Telefoonnummer van de baan": "phone",
-    "E-mailadres van de baan": "email",
+    "Name of the course": "name",
+    "Number of holes": "holes",
+    "Kind of course": "kind",
+    "What do you need to play there?": "access",
+    "Street and number": "street",
+    "Postal code": "postalCode",
+    "Town": "city",
+    "Phone number of the course": "phone",
+    "Email address of the course": "email",
 }
 ANSWERS = {
     "holes": {"9": 9, "18": 18},
     "kind": {
         "Pitch & putt": "pitch-putt",
-        "Shortgolf": "shortgolf",
-        "Par 3-baan van een golfclub": "par3",
+        "Short golf": "shortgolf",
+        "Par 3 course of a golf club": "par3",
     },
     "access": {
-        "Niets, of dat weet ik niet": None,
-        "Baanpermissie": "permit",
+        "Nothing, or I don't know": None,
+        "Course permit (baanpermissie)": "permit",
         "Handicap 54": "handicap",
     },
 }
 
 
 def parse(body):
-    """De ingevulde velden, in de volgorde van QUESTIONS."""
+    """The fields that were filled in, in the order of QUESTIONS."""
     answers = {}
     for part in re.split(r"^### ", body.replace("\r\n", "\n"), flags=re.MULTILINE):
         question, _, answer = part.partition("\n")
@@ -74,7 +74,7 @@ def next_id(courses):
 
 
 def similar(course, courses):
-    """Banen die misschien dezelfde zijn, om met de hand na te kijken."""
+    """Courses that may be the same one, for a person to look at."""
     name = course["name"].lower()
     return [
         other
@@ -85,7 +85,7 @@ def similar(course, courses):
 
 
 def code(text):
-    """Als code, zodat een naam geen link, plaatje of @vermelding kan worden."""
+    """As code, so that a name cannot become a link, an image or a @mention."""
     return "`" + re.sub(r"[`|\s]+", " ", str(text)).strip()[:200] + "`"
 
 
@@ -113,10 +113,10 @@ def comment(number, text):
 
 
 def push(number, data):
-    branch = f"baan/issue-{number}"
+    branch = f"course/issue-{number}"
     check.SOURCE.write_text(check.to_text(data), encoding="utf-8")
     run("git", "checkout", "-q", "-B", branch)
-    run("git", "commit", "-q", "-m", f"Nieuwe baan uit #{number}", check.SOURCE.name)
+    run("git", "commit", "-q", "-m", f"New course from #{number}", check.SOURCE.name)
     run("git", "push", "-q", "--force", "origin", branch)
     run("git", "checkout", "-q", "main")
     return branch
@@ -133,8 +133,8 @@ def handle(issue):
         lines = "\n".join(f"- {code(problem)}" for problem in problems)
         comment(
             number,
-            f"Er klopt nog iets niet:\n\n{lines}\n\nPas je aanvraag hierboven aan "
-            "met Edit. Daarna kijk ik opnieuw.",
+            f"Something is not right yet:\n\n{lines}\n\nPlease edit your request above. "
+            "It is then checked again.",
         )
         return
 
@@ -142,22 +142,22 @@ def handle(issue):
     link = f"https://github.com/{REPOSITORY}/compare/main...{branch}?" + urlencode(
         {
             "quick_pull": 1,
-            "title": f"Nieuwe baan uit #{number}",
+            "title": f"New course from #{number}",
             "body": f"Closes #{number}",
         }
     )
     fields = "\n".join(f"| {key} | {code(value)} |" for key, value in course.items())
     doubles = "".join(
-        f"- {code(other['name'])}, nummer {other['id']}\n"
+        f"- {code(other['name'])}, id {other['id']}\n"
         for other in similar(course, courses)
     )
     comment(
         number,
-        "Dank je wel, de gegevens zijn compleet. De maker van de app kijkt ernaar.\n\n"
-        f"| Veld | Waarde |\n|---|---|\n{fields}\n\n"
-        + (f"**Lijkt op een baan die er al is:**\n\n{doubles}\n" if doubles else "")
-        + f"Voor de maker: [bekijk de wijziging en keur hem goed]({link}). "
-        "Klopt er iets niet, pas dan de aanvraag hierboven aan.",
+        "Thank you, the details are complete. The maker of the app will take a look.\n\n"
+        f"| Field | Value |\n|---|---|\n{fields}\n\n"
+        + (f"**Looks like a course that is already there:**\n\n{doubles}\n" if doubles else "")
+        + f"For the maker: [review and approve the change]({link}). "
+        "To correct something, edit the request above.",
     )
 
 
