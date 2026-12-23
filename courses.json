@@ -1,0 +1,259 @@
+{
+  "courses": [
+    {
+      "id": 1,
+      "name": "Diepenheim",
+      "holes": 18,
+      "kind": "pitch-putt",
+      "street": "Hengevelderweg 3",
+      "postalCode": "7478 PE",
+      "city": "Diepenheim",
+      "phone": "0547-351990",
+      "email": "diepenheim@pitch-putt-twente.nl"
+    },
+    {
+      "id": 2,
+      "name": "Doetinchem",
+      "holes": 18,
+      "kind": "pitch-putt",
+      "street": "Liemersweg 99",
+      "postalCode": "7006 GG",
+      "city": "Doetinchem",
+      "phone": "0314-364698",
+      "email": "info@pitch-putt-doetinchem.nl"
+    },
+    {
+      "id": 3,
+      "name": "Groenlo",
+      "holes": 18,
+      "kind": "pitch-putt",
+      "street": "Oude Winterswijkseweg 45a",
+      "postalCode": "7141 DE",
+      "city": "Groenlo",
+      "phone": "0544-464142",
+      "email": "info@deblanckenborg.nl"
+    },
+    {
+      "id": 4,
+      "name": "Groningen",
+      "holes": 18,
+      "kind": "pitch-putt",
+      "street": "Bieskemaar 10",
+      "postalCode": "9735 AE",
+      "city": "Groningen",
+      "phone": "050-3080123",
+      "email": "groningen@pitch-putt.nl"
+    },
+    {
+      "id": 5,
+      "name": "Huninga's Heem",
+      "holes": 18,
+      "kind": "pitch-putt",
+      "street": "Huningaweg 7",
+      "postalCode": "9682 PA",
+      "city": "Oostwold",
+      "phone": "0597-552221",
+      "email": "info@huningasheem.nl"
+    },
+    {
+      "id": 6,
+      "name": "Kameryck",
+      "holes": 18,
+      "kind": "pitch-putt",
+      "street": "Oortjespad 3",
+      "postalCode": "3471 HD",
+      "city": "Kamerik",
+      "phone": "0348-400771",
+      "email": "info@kameryck.nl"
+    },
+    {
+      "id": 7,
+      "name": "Koudum",
+      "holes": 18,
+      "kind": "pitch-putt",
+      "street": "Nieuweweg 42",
+      "postalCode": "8723 EB",
+      "city": "Koudum",
+      "phone": "0514-522246",
+      "email": "koudum@pitch-putt.nl"
+    },
+    {
+      "id": 8,
+      "name": "Leeuwarden",
+      "holes": 18,
+      "kind": "pitch-putt",
+      "street": "Noarder Stienplaat 3",
+      "postalCode": "8939 DA",
+      "city": "Leeuwarden",
+      "phone": "058-2889666",
+      "email": "info@hetbuiten-land.nl"
+    },
+    {
+      "id": 9,
+      "name": "Lemele",
+      "holes": 18,
+      "kind": "pitch-putt",
+      "street": "Lage Esweg 5",
+      "postalCode": "8148 RA",
+      "city": "Lemele",
+      "phone": "0572-331413",
+      "email": "lemele@pitch-putt.nl"
+    },
+    {
+      "id": 10,
+      "name": "Molenhoek",
+      "holes": 18,
+      "kind": "pitch-putt",
+      "street": "Lierweg 2C",
+      "postalCode": "6584 DC",
+      "city": "Molenhoek",
+      "phone": "024-3880552",
+      "email": "molenhoek@pitch-putt.nl"
+    },
+    {
+      "id": 11,
+      "name": "Oirschot",
+      "holes": 18,
+      "kind": "pitch-putt",
+      "street": "Spoordonkseweg 80",
+      "postalCode": "5688 KE",
+      "city": "Oirschot",
+      "phone": "0499-573671",
+      "email": "info@komaen.nl"
+    },
+    {
+      "id": 12,
+      "name": "Papendal/Arnhem",
+      "holes": 18,
+      "kind": "pitch-putt",
+      "street": "Papendallaan 3",
+      "postalCode": "6816 VD",
+      "city": "Arnhem",
+      "phone": "06-82300303",
+      "email": "papendal@pitch-putt.nl"
+    },
+    {
+      "id": 13,
+      "name": "Rhoon",
+      "holes": 18,
+      "kind": "pitch-putt",
+      "street": "Albrandswaardsedijk 160",
+      "postalCode": "3172 XB",
+      "city": "Poortugaal",
+      "phone": "010-5011500",
+      "email": "info@abel-restaurant.nl"
+    },
+    {
+      "id": 14,
+      "name": "Strand Horst",
+      "holes": 18,
+      "kind": "pitch-putt",
+      "street": "Palmbosweg 4",
+      "postalCode": "3853 LB",
+      "city": "Ermelo",
+      "phone": "0341-552431",
+      "email": "info@pitch-putt-strandhorst.nl"
+    },
+    {
+      "id": 15,
+      "name": "'t Lohr",
+      "sortName": "Lohr",
+      "holes": 18,
+      "kind": "pitch-putt",
+      "street": "Lohrpad 2",
+      "postalCode": "7083 AX",
+      "city": "Voorst",
+      "phone": "0315-631697",
+      "email": "info@hetlohr.nl"
+    },
+    {
+      "id": 16,
+      "name": "Orvelte",
+      "holes": 18,
+      "kind": "pitch-putt",
+      "street": "Meester J.B. Kanweg 3",
+      "postalCode": "9439 TD",
+      "city": "Witteveen",
+      "phone": "0593-564100",
+      "email": "orveltermarke@landal.com"
+    },
+    {
+      "id": 17,
+      "name": "Bussloo",
+      "holes": 18,
+      "kind": "pitch-putt",
+      "street": "Withagenweg 17",
+      "postalCode": "7384 SB",
+      "city": "Wilp",
+      "phone": "0571-261212",
+      "email": "info@multifunbussloo.nl"
+    },
+    {
+      "id": 18,
+      "name": "Esonstad",
+      "holes": 18,
+      "kind": "pitch-putt",
+      "street": "Skanserwei 28",
+      "postalCode": "9133 DV",
+      "city": "Anjum",
+      "phone": "0519-329555",
+      "email": "fe.esonstad@landal.com"
+    },
+    {
+      "id": 19,
+      "name": "Heerde",
+      "holes": 18,
+      "kind": "pitch-putt",
+      "street": "Kromme Allee 5",
+      "postalCode": "8181 NV",
+      "city": "Heerde",
+      "phone": "0578-623764",
+      "email": "info@pitchenputtheerde.nl"
+    },
+    {
+      "id": 20,
+      "name": "Het Rijk van Margraten",
+      "sortName": "Rijk van Margraten",
+      "holes": 9,
+      "kind": "shortgolf",
+      "street": "Bemelerweg 99",
+      "postalCode": "6267 AL",
+      "city": "Cadier en Keer",
+      "phone": "043-3569999",
+      "email": "info@golfbaanhetrijkvanmargraten.nl"
+    },
+    {
+      "id": 21,
+      "name": "Kapelkeshof",
+      "holes": 18,
+      "kind": "pitch-putt",
+      "street": "Roomweg 85",
+      "postalCode": "5985 NS",
+      "city": "Grashoek",
+      "phone": "077-3082677",
+      "email": "info@kapelkeshof.nl"
+    },
+    {
+      "id": 22,
+      "name": "Play & Stay Ruinerwold",
+      "holes": 18,
+      "kind": "pitch-putt",
+      "street": "Weerwille 16A",
+      "postalCode": "7961 LV",
+      "city": "Ruinerwold",
+      "phone": "06-20804123",
+      "email": "info@playstay.nl"
+    },
+    {
+      "id": 23,
+      "name": "Maurik",
+      "holes": 18,
+      "kind": "pitch-putt",
+      "street": "Eiland van Maurik 15",
+      "postalCode": "4021 GG",
+      "city": "Maurik",
+      "phone": "0344-691252",
+      "email": "info@multigolf.nl"
+    }
+  ]
+}

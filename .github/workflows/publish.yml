@@ -1,0 +1,36 @@
+name: Banen controleren en publiceren
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: Controleren
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 -m unittest
+      - run: python3 check.py --out _site
+      - uses: actions/upload-pages-artifact@v5
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+
+  publish:
+    name: Publiceren
+    needs: check
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: https://maartenpeels.github.io/pitch-putt-banen/v1/courses.json
+    concurrency: pages
+    steps:
+      - uses: actions/deploy-pages@v5
