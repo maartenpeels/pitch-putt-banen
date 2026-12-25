@@ -1316,6 +1316,7 @@
     {
       "id": 114,
       "name": "Testbaan",
+      "closed": true,
       "holes": 9,
       "kind": "pitch-putt",
       "city": "Utrecht"
