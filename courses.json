@@ -1312,6 +1312,13 @@
       "city": "Hengelo (Gelderland)",
       "phone": "0575-467533",
       "email": "info@gczelle.nl"
+    },
+    {
+      "id": 114,
+      "name": "Testbaan",
+      "holes": 9,
+      "kind": "pitch-putt",
+      "city": "Utrecht"
     }
   ]
 }
