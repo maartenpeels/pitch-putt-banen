@@ -36,6 +36,11 @@ CHOICE_FIELDS = {
     "kind": ("pitch-putt", "shortgolf", "par3"),
     "access": ("permit", "handicap"),
 }
+# Where the course is on the map, in degrees. Optional, but both or neither.
+LOCATION_FIELDS = {
+    "lat": (50.7, 53.6),
+    "lon": (3.3, 7.3),
+}
 LANDSCAPE = {
     "mood": ("day", "morning", "evening", "heath"),
     "background": ("hills", "dunes", "polder"),
@@ -43,7 +48,10 @@ LANDSCAPE = {
     "water": (True, False),
     "flag": ("red", "yellow", "blue", "purple"),
 }
-FIELDS = {"id", "name", "holes", "closed", "landscape", *CHOICE_FIELDS, *TEXT_FIELDS}
+FIELDS = {
+    "id", "name", "holes", "closed", "landscape",
+    *CHOICE_FIELDS, *TEXT_FIELDS, *LOCATION_FIELDS,
+}
 
 
 class InvalidList(Exception):
@@ -108,6 +116,16 @@ def _check_course(course, label):
                 f'{label}: "{field}" is wrong: {course[field]!r}. '
                 "Leave it out if you do not know it."
             )
+    for field, (lowest, highest) in LOCATION_FIELDS.items():
+        if field in course and not (
+            type(course[field]) in (int, float) and lowest <= course[field] <= highest
+        ):
+            yield (
+                f'{label}: "{field}" must be a number from {lowest} to {highest}, '
+                "without quotes."
+            )
+    if ("lat" in course) != ("lon" in course):
+        yield f'{label}: "lat" and "lon" belong together. Fill in both or neither.'
     if "landscape" in course:
         yield from _check_landscape(course["landscape"], label)
 

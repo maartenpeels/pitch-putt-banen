@@ -9,7 +9,9 @@
       "postalCode": "7478 PE",
       "city": "Diepenheim",
       "phone": "0547-351990",
-      "email": "diepenheim@pitch-putt-twente.nl"
+      "email": "diepenheim@pitch-putt-twente.nl",
+      "lat": 52.19794,
+      "lon": 6.59057
     },
     {
       "id": 2,
@@ -20,7 +22,9 @@
       "postalCode": "7006 GG",
       "city": "Doetinchem",
       "phone": "0314-364698",
-      "email": "info@pitch-putt-doetinchem.nl"
+      "email": "info@pitch-putt-doetinchem.nl",
+      "lat": 51.96812,
+      "lon": 6.23682
     },
     {
       "id": 3,
@@ -31,7 +35,9 @@
       "postalCode": "7141 DE",
       "city": "Groenlo",
       "phone": "0544-464142",
-      "email": "info@deblanckenborg.nl"
+      "email": "info@deblanckenborg.nl",
+      "lat": 52.03222,
+      "lon": 6.63639
     },
     {
       "id": 4,
@@ -42,7 +48,9 @@
       "postalCode": "9735 AE",
       "city": "Groningen",
       "phone": "050-3080123",
-      "email": "groningen@pitch-putt.nl"
+      "email": "groningen@pitch-putt.nl",
+      "lat": 53.24094,
+      "lon": 6.59652
     },
     {
       "id": 5,
@@ -53,7 +61,9 @@
       "postalCode": "9682 PA",
       "city": "Oostwold",
       "phone": "0597-552221",
-      "email": "info@huningasheem.nl"
+      "email": "info@huningasheem.nl",
+      "lat": 53.20181,
+      "lon": 7.03275
     },
     {
       "id": 6,
@@ -64,7 +74,9 @@
       "postalCode": "3471 HD",
       "city": "Kamerik",
       "phone": "0348-400771",
-      "email": "info@kameryck.nl"
+      "email": "info@kameryck.nl",
+      "lat": 52.13047,
+      "lon": 4.90664
     },
     {
       "id": 7,
@@ -75,7 +87,9 @@
       "postalCode": "8723 EB",
       "city": "Koudum",
       "phone": "0514-522246",
-      "email": "koudum@pitch-putt.nl"
+      "email": "koudum@pitch-putt.nl",
+      "lat": 52.9196,
+      "lon": 5.46119
     },
     {
       "id": 8,
@@ -86,7 +100,9 @@
       "postalCode": "8939 DA",
       "city": "Leeuwarden",
       "phone": "058-2889666",
-      "email": "info@hetbuiten-land.nl"
+      "email": "info@hetbuiten-land.nl",
+      "lat": 53.18372,
+      "lon": 5.85406
     },
     {
       "id": 9,
@@ -97,7 +113,9 @@
       "postalCode": "8148 RA",
       "city": "Lemele",
       "phone": "0572-331413",
-      "email": "lemele@pitch-putt.nl"
+      "email": "lemele@pitch-putt.nl",
+      "lat": 52.45342,
+      "lon": 6.41103
     },
     {
       "id": 10,
@@ -108,7 +126,9 @@
       "postalCode": "6584 DC",
       "city": "Molenhoek",
       "phone": "024-3880552",
-      "email": "molenhoek@pitch-putt.nl"
+      "email": "molenhoek@pitch-putt.nl",
+      "lat": 51.77503,
+      "lon": 5.87621
     },
     {
       "id": 11,
@@ -119,7 +139,9 @@
       "postalCode": "5688 KE",
       "city": "Oirschot",
       "phone": "0499-573671",
-      "email": "info@komaen.nl"
+      "email": "info@komaen.nl",
+      "lat": 51.5165,
+      "lon": 5.27963
     },
     {
       "id": 12,
@@ -130,7 +152,9 @@
       "postalCode": "6816 VD",
       "city": "Arnhem",
       "phone": "06-82300303",
-      "email": "papendal@pitch-putt.nl"
+      "email": "papendal@pitch-putt.nl",
+      "lat": 52.01016,
+      "lon": 5.82475
     },
     {
       "id": 13,
@@ -141,7 +165,9 @@
       "postalCode": "3172 XB",
       "city": "Poortugaal",
       "phone": "010-5011500",
-      "email": "info@abel-restaurant.nl"
+      "email": "info@abel-restaurant.nl",
+      "lat": 51.84584,
+      "lon": 4.41731
     },
     {
       "id": 14,
@@ -152,7 +178,9 @@
       "postalCode": "3853 LB",
       "city": "Ermelo",
       "phone": "0341-552431",
-      "email": "info@pitch-putt-strandhorst.nl"
+      "email": "info@pitch-putt-strandhorst.nl",
+      "lat": 52.30227,
+      "lon": 5.55406
     },
     {
       "id": 15,
@@ -164,7 +192,9 @@
       "postalCode": "7083 AX",
       "city": "Voorst",
       "phone": "0315-631697",
-      "email": "info@hetlohr.nl"
+      "email": "info@hetlohr.nl",
+      "lat": 51.86961,
+      "lon": 6.41651
     },
     {
       "id": 16,
@@ -175,7 +205,9 @@
       "postalCode": "9439 TD",
       "city": "Witteveen",
       "phone": "0593-564100",
-      "email": "orveltermarke@landal.com"
+      "email": "orveltermarke@landal.com",
+      "lat": 52.83374,
+      "lon": 6.6612
     },
     {
       "id": 17,
@@ -186,7 +218,9 @@
       "postalCode": "7384 SB",
       "city": "Wilp",
       "phone": "0571-261212",
-      "email": "info@multifunbussloo.nl"
+      "email": "info@multifunbussloo.nl",
+      "lat": 52.20137,
+      "lon": 6.09192
     },
     {
       "id": 18,
@@ -197,7 +231,9 @@
       "postalCode": "9133 DV",
       "city": "Anjum",
       "phone": "0519-329555",
-      "email": "fe.esonstad@landal.com"
+      "email": "fe.esonstad@landal.com",
+      "lat": 53.37558,
+      "lon": 6.15846
     },
     {
       "id": 19,
@@ -208,7 +244,9 @@
       "postalCode": "8181 NV",
       "city": "Heerde",
       "phone": "0578-623764",
-      "email": "info@pitchenputtheerde.nl"
+      "email": "info@pitchenputtheerde.nl",
+      "lat": 52.39803,
+      "lon": 6.01213
     },
     {
       "id": 20,
@@ -220,7 +258,9 @@
       "postalCode": "6267 AL",
       "city": "Cadier en Keer",
       "phone": "043-3569999",
-      "email": "info@golfbaanhetrijkvanmargraten.nl"
+      "email": "info@golfbaanhetrijkvanmargraten.nl",
+      "lat": 50.83845,
+      "lon": 5.75746
     },
     {
       "id": 21,
@@ -231,7 +271,9 @@
       "postalCode": "5985 NS",
       "city": "Grashoek",
       "phone": "077-3082677",
-      "email": "info@kapelkeshof.nl"
+      "email": "info@kapelkeshof.nl",
+      "lat": 51.36533,
+      "lon": 5.94341
     },
     {
       "id": 22,
@@ -242,7 +284,9 @@
       "postalCode": "7961 LV",
       "city": "Ruinerwold",
       "phone": "06-20804123",
-      "email": "info@playstay.nl"
+      "email": "info@playstay.nl",
+      "lat": 52.71548,
+      "lon": 6.3066
     },
     {
       "id": 23,
@@ -253,7 +297,9 @@
       "postalCode": "4021 GG",
       "city": "Maurik",
       "phone": "0344-691252",
-      "email": "info@multigolf.nl"
+      "email": "info@multigolf.nl",
+      "lat": 51.97523,
+      "lon": 5.41982
     },
     {
       "id": 24,
@@ -264,7 +310,9 @@
       "postalCode": "3313 LP",
       "city": "Dordrecht",
       "phone": "078-6211221",
-      "email": "info@crayesteingolf.nl"
+      "email": "info@crayesteingolf.nl",
+      "lat": 51.817,
+      "lon": 4.74575
     },
     {
       "id": 25,
@@ -275,7 +323,9 @@
       "postalCode": "4328 PB",
       "city": "Burgh-Haamstede",
       "phone": "0111-654400",
-      "email": "info@boerderijmolenberg.nl"
+      "email": "info@boerderijmolenberg.nl",
+      "lat": 51.68402,
+      "lon": 3.72451
     },
     {
       "id": 26,
@@ -285,7 +335,9 @@
       "street": "Witrijt 10",
       "postalCode": "5571 XH",
       "city": "Bergeijk",
-      "phone": "0497-367371"
+      "phone": "0497-367371",
+      "lat": 51.31172,
+      "lon": 5.2623
     },
     {
       "id": 27,
@@ -297,7 +349,9 @@
       "postalCode": "2266 NA",
       "city": "Leidschendam",
       "phone": "070-3175653",
-      "email": "info@golfparkdestar.nl"
+      "email": "info@golfparkdestar.nl",
+      "lat": 52.08416,
+      "lon": 4.40947
     },
     {
       "id": 28,
@@ -308,7 +362,9 @@
       "postalCode": "5683 RZ",
       "city": "Best",
       "phone": "0499-391443",
-      "email": "info@bestgolf.nl"
+      "email": "info@bestgolf.nl",
+      "lat": 51.49234,
+      "lon": 5.41031
     },
     {
       "id": 29,
@@ -319,7 +375,9 @@
       "postalCode": "5851 EE",
       "city": "Afferden (Limburg)",
       "phone": "0485-530084",
-      "email": "info@bleijenbeek.nl"
+      "email": "info@bleijenbeek.nl",
+      "lat": 51.63647,
+      "lon": 6.06231
     },
     {
       "id": 30,
@@ -331,7 +389,9 @@
       "postalCode": "8426 NA",
       "city": "Appelscha",
       "phone": "06-57848818",
-      "email": "receptie@golfparkdehildenberg.nl"
+      "email": "receptie@golfparkdehildenberg.nl",
+      "lat": 52.9423,
+      "lon": 6.35267
     },
     {
       "id": 31,
@@ -342,7 +402,9 @@
       "postalCode": "5085 ND",
       "city": "Esbeek",
       "phone": "013-5169966",
-      "email": "info@golfclubmiddenbrabant.nl"
+      "email": "info@golfclubmiddenbrabant.nl",
+      "lat": 51.44733,
+      "lon": 5.14357
     },
     {
       "id": 32,
@@ -354,7 +416,9 @@
       "postalCode": "5121 RG",
       "city": "Rijen",
       "phone": "0161-222520",
-      "email": "info@deleemput.nl"
+      "email": "info@deleemput.nl",
+      "lat": 51.58826,
+      "lon": 4.89845
     },
     {
       "id": 33,
@@ -365,7 +429,9 @@
       "postalCode": "7548 RR",
       "city": "Enschede",
       "phone": "053-4281363",
-      "email": "info@spielehof.nl"
+      "email": "info@spielehof.nl",
+      "lat": 52.20171,
+      "lon": 6.7849
     },
     {
       "id": 34,
@@ -376,7 +442,9 @@
       "postalCode": "9536 PR",
       "city": "Ees",
       "phone": "0599-236328",
-      "email": "info@countrygolfees.nl"
+      "email": "info@countrygolfees.nl",
+      "lat": 52.90667,
+      "lon": 6.81356
     },
     {
       "id": 35,
@@ -387,7 +455,9 @@
       "postalCode": "8255 PJ",
       "city": "Swifterbant",
       "phone": "0321-324403",
-      "email": "info@shortgolf.nl"
+      "email": "info@shortgolf.nl",
+      "lat": 52.58169,
+      "lon": 5.62625
     },
     {
       "id": 36,
@@ -398,7 +468,9 @@
       "postalCode": "3781 PR",
       "city": "Voorthuizen",
       "phone": "06-10923277",
-      "email": "info@shortgolfen.nl"
+      "email": "info@shortgolfen.nl",
+      "lat": 52.17506,
+      "lon": 5.61494
     },
     {
       "id": 37,
@@ -409,7 +481,9 @@
       "postalCode": "6287 AA",
       "city": "Eys",
       "phone": "043-4511207",
-      "email": "info@eyserhof.nl"
+      "email": "info@eyserhof.nl",
+      "lat": 50.82436,
+      "lon": 5.929
     },
     {
       "id": 38,
@@ -420,7 +494,9 @@
       "postalCode": "4506 JG",
       "city": "Cadzand-Bad",
       "phone": "0117-391234",
-      "email": "info@greenz-cadzandbad.nl"
+      "email": "info@greenz-cadzandbad.nl",
+      "lat": 51.37907,
+      "lon": 3.39931
     },
     {
       "id": 39,
@@ -431,7 +507,9 @@
       "postalCode": "7497 MX",
       "city": "Bentelo",
       "phone": "06-30845087",
-      "email": "info@shortgolfhofvantwente.nl"
+      "email": "info@shortgolfhofvantwente.nl",
+      "lat": 52.2405,
+      "lon": 6.69538
     },
     {
       "id": 40,
@@ -442,7 +520,9 @@
       "postalCode": "7651 KP",
       "city": "Tubbergen",
       "phone": "0546-621378",
-      "email": "info@shortgolftwente.nl"
+      "email": "info@shortgolftwente.nl",
+      "lat": 52.40995,
+      "lon": 6.80609
     },
     {
       "id": 41,
@@ -453,7 +533,9 @@
       "postalCode": "4286 LN",
       "city": "Almkerk",
       "phone": "0183-403592",
-      "email": "info@golfpark-almkreek.nl"
+      "email": "info@golfpark-almkreek.nl",
+      "lat": 51.77229,
+      "lon": 4.97223
     },
     {
       "id": 42,
@@ -464,7 +546,9 @@
       "postalCode": "9161 CZ",
       "city": "Hollum",
       "phone": "0519-554219",
-      "email": "info@golfbaanameland.nl"
+      "email": "info@golfbaanameland.nl",
+      "lat": 53.44864,
+      "lon": 5.643
     },
     {
       "id": 43,
@@ -475,7 +559,9 @@
       "postalCode": "1186 VG",
       "city": "Amstelveen",
       "phone": "020-3030510",
-      "email": "info@amsteldijk.nl"
+      "email": "info@amsteldijk.nl",
+      "lat": 52.2807,
+      "lon": 4.87617
     },
     {
       "id": 44,
@@ -487,7 +573,9 @@
       "postalCode": "6603 LP",
       "city": "Wijchen",
       "phone": "024-6420039",
-      "email": "info@golfparkdeberendonck.nl"
+      "email": "info@golfparkdeberendonck.nl",
+      "lat": 51.81024,
+      "lon": 5.76941
     },
     {
       "id": 45,
@@ -499,7 +587,9 @@
       "postalCode": "7383 RP",
       "city": "Voorst",
       "phone": "0571-261955",
-      "email": "info@debreuninkhof.nl"
+      "email": "info@debreuninkhof.nl",
+      "lat": 52.19902,
+      "lon": 6.12452
     },
     {
       "id": 46,
@@ -510,7 +600,9 @@
       "postalCode": "6445 PA",
       "city": "Brunssum",
       "phone": "045-5646300",
-      "email": "info@golfresortbrunssum.nl"
+      "email": "info@golfresortbrunssum.nl",
+      "lat": 50.93493,
+      "lon": 6.00964
     },
     {
       "id": 47,
@@ -522,7 +614,9 @@
       "postalCode": "5513 NE",
       "city": "Wintelre",
       "phone": "040-2051805",
-      "email": "info@hetcaves.nl"
+      "email": "info@hetcaves.nl",
+      "lat": 51.43648,
+      "lon": 5.33628
     },
     {
       "id": 48,
@@ -533,7 +627,9 @@
       "postalCode": "3566 ME",
       "city": "Utrecht",
       "phone": "030-7400075",
-      "email": "info@chichiutrecht.nl"
+      "email": "info@chichiutrecht.nl",
+      "lat": 52.12294,
+      "lon": 5.13928
     },
     {
       "id": 49,
@@ -545,7 +641,9 @@
       "postalCode": "7854 TD",
       "city": "Aalden",
       "phone": "0591-371929",
-      "email": "info@dgcdegelpenberg.nl"
+      "email": "info@dgcdegelpenberg.nl",
+      "lat": 52.8007,
+      "lon": 6.69672
     },
     {
       "id": 50,
@@ -557,7 +655,9 @@
       "postalCode": "4465 BH",
       "city": "Goes",
       "phone": "0113-229557",
-      "email": "info@goesegolf.nl"
+      "email": "info@goesegolf.nl",
+      "lat": 51.52149,
+      "lon": 3.91136
     },
     {
       "id": 51,
@@ -569,7 +669,9 @@
       "postalCode": "7645 AJ",
       "city": "Hoge Hexel",
       "phone": "0546-697265",
-      "email": "info@degolfweide.nl"
+      "email": "info@degolfweide.nl",
+      "lat": 52.40681,
+      "lon": 6.56923
     },
     {
       "id": 52,
@@ -580,7 +682,9 @@
       "postalCode": "2142 ED",
       "city": "Cruquius",
       "phone": "023-5589000",
-      "email": "info@haarlemmermeerschegolfclub.nl"
+      "email": "info@haarlemmermeerschegolfclub.nl",
+      "lat": 52.3383,
+      "lon": 4.65755
     },
     {
       "id": 53,
@@ -592,7 +696,9 @@
       "postalCode": "5221 BC",
       "city": "'s-Hertogenbosch",
       "phone": "073-6390101",
-      "email": "info@golfparkdehaverleij.nl"
+      "email": "info@golfparkdehaverleij.nl",
+      "lat": 51.72455,
+      "lon": 5.25507
     },
     {
       "id": 54,
@@ -603,7 +709,9 @@
       "postalCode": "1967 PR",
       "city": "Heemskerk",
       "phone": "0251-250088",
-      "email": "receptie@heemskerksegolfclub.nl"
+      "email": "receptie@heemskerksegolfclub.nl",
+      "lat": 52.49641,
+      "lon": 4.71026
     },
     {
       "id": 55,
@@ -614,7 +722,9 @@
       "postalCode": "9301 ZP",
       "city": "Roden",
       "phone": "050-5015103",
-      "email": "info@golfclubholthuizen.nl"
+      "email": "info@golfclubholthuizen.nl",
+      "lat": 53.14389,
+      "lon": 6.44814
     },
     {
       "id": 56,
@@ -626,7 +736,9 @@
       "postalCode": "4273 LA",
       "city": "Hank",
       "phone": "0162-402820",
-      "email": "info@golfparkdekurenpolder.nl"
+      "email": "info@golfparkdekurenpolder.nl",
+      "lat": 51.72313,
+      "lon": 4.88514
     },
     {
       "id": 57,
@@ -636,7 +748,9 @@
       "street": "Schafferweg 29",
       "postalCode": "9907 TA",
       "city": "Losdorp",
-      "phone": "0596-591408"
+      "phone": "0596-591408",
+      "lat": 53.37243,
+      "lon": 6.84447
     },
     {
       "id": 58,
@@ -647,7 +761,9 @@
       "postalCode": "7936 TP",
       "city": "Tiendeveen",
       "phone": "0528-331558",
-      "email": "receptie@martensplek.nl"
+      "email": "receptie@martensplek.nl",
+      "lat": 52.76151,
+      "lon": 6.56427
     },
     {
       "id": 59,
@@ -658,7 +774,9 @@
       "postalCode": "1411 DL",
       "city": "Naarden",
       "phone": "035-2014793",
-      "email": "info@golfpark-naarderbos.nl"
+      "email": "info@golfpark-naarderbos.nl",
+      "lat": 52.31984,
+      "lon": 5.13884
     },
     {
       "id": 60,
@@ -669,7 +787,9 @@
       "postalCode": "1787 PC",
       "city": "Julianadorp",
       "phone": "0223-698319",
-      "email": "info@golfbaanooghduyne.nl"
+      "email": "info@golfbaanooghduyne.nl",
+      "lat": 52.89524,
+      "lon": 4.7332
     },
     {
       "id": 61,
@@ -681,7 +801,9 @@
       "postalCode": "5977 NP",
       "city": "Evertsoord",
       "phone": "077-4678030",
-      "email": "info@depeelsegolf.nl"
+      "email": "info@depeelsegolf.nl",
+      "lat": 51.38426,
+      "lon": 5.96273
     },
     {
       "id": 62,
@@ -692,7 +814,9 @@
       "postalCode": "1731 RM",
       "city": "Winkel",
       "phone": "0224-540216",
-      "email": "contact@regthuysgolf.nl"
+      "email": "contact@regthuysgolf.nl",
+      "lat": 52.75204,
+      "lon": 4.91265
     },
     {
       "id": 63,
@@ -703,7 +827,9 @@
       "postalCode": "9514 BX",
       "city": "Gasselternijveen",
       "phone": "0599-564661",
-      "email": "secretariaat@semslanden.nl"
+      "email": "secretariaat@semslanden.nl",
+      "lat": 52.98567,
+      "lon": 6.80671
     },
     {
       "id": 64,
@@ -714,7 +840,9 @@
       "postalCode": "3438 HX",
       "city": "Nieuwegein",
       "phone": "030-2083005",
-      "email": "info@shortgolf-utrecht.nl"
+      "email": "info@shortgolf-utrecht.nl",
+      "lat": 52.05806,
+      "lon": 5.09257
     },
     {
       "id": 65,
@@ -725,7 +853,9 @@
       "postalCode": "1817 BM",
       "city": "Alkmaar",
       "phone": "072-5111555",
-      "email": "info@sluispolder.nl"
+      "email": "info@sluispolder.nl",
+      "lat": 52.65755,
+      "lon": 4.73968
     },
     {
       "id": 66,
@@ -736,7 +866,9 @@
       "postalCode": "1981 LT",
       "city": "Velsen-Zuid",
       "phone": "023-5385599",
-      "email": "info@golfbaanspaarnwoude.nl"
+      "email": "info@golfbaanspaarnwoude.nl",
+      "lat": 52.43092,
+      "lon": 4.699
     },
     {
       "id": 67,
@@ -748,7 +880,9 @@
       "postalCode": "1795 JX",
       "city": "De Cocksdorp",
       "phone": "0222-316539",
-      "email": "info@texelse.nl"
+      "email": "info@texelse.nl",
+      "lat": 53.14682,
+      "lon": 4.85432
     },
     {
       "id": 68,
@@ -760,7 +894,9 @@
       "postalCode": "3992 LS",
       "city": "Houten",
       "phone": "030-6369233",
-      "email": "manager@deutrechtse.nl"
+      "email": "manager@deutrechtse.nl",
+      "lat": 52.03084,
+      "lon": 5.12416
     },
     {
       "id": 69,
@@ -771,7 +907,9 @@
       "street": "Paukenweg 1",
       "postalCode": "4337 WH",
       "city": "Middelburg",
-      "phone": "0118-567490"
+      "phone": "0118-567490",
+      "lat": 51.4794,
+      "lon": 3.63895
     },
     {
       "id": 70,
@@ -783,7 +921,9 @@
       "postalCode": "4655 TB",
       "city": "De Heen",
       "phone": "0167-502621",
-      "email": "info@akkermans.com"
+      "email": "info@akkermans.com",
+      "lat": 51.60688,
+      "lon": 4.24522
     },
     {
       "id": 71,
@@ -795,7 +935,9 @@
       "postalCode": "1341 AA",
       "city": "Almere",
       "phone": "036-5219160",
-      "email": "secretariaat@almeerderhout.nl"
+      "email": "secretariaat@almeerderhout.nl",
+      "lat": 52.34662,
+      "lon": 5.28761
     },
     {
       "id": 72,
@@ -807,7 +949,9 @@
       "postalCode": "3585 LH",
       "city": "Utrecht",
       "phone": "030-2546648",
-      "email": "secretariaat@amelisweerd.nl"
+      "email": "secretariaat@amelisweerd.nl",
+      "lat": 52.06305,
+      "lon": 5.15084
     },
     {
       "id": 73,
@@ -820,7 +964,9 @@
       "postalCode": "3722 GZ",
       "city": "Bilthoven",
       "phone": "030-2280561",
-      "email": "kantoor@biltseduinen.nl"
+      "email": "kantoor@biltseduinen.nl",
+      "lat": 52.12988,
+      "lon": 5.21911
     },
     {
       "id": 74,
@@ -833,7 +979,9 @@
       "postalCode": "5406 XK",
       "city": "Uden",
       "phone": "0413-257701",
-      "email": "info@golfparkdebontebij.nl"
+      "email": "info@golfparkdebontebij.nl",
+      "lat": 51.6789,
+      "lon": 5.59907
     },
     {
       "id": 75,
@@ -845,7 +993,9 @@
       "postalCode": "5121 HD",
       "city": "Rijen",
       "phone": "0161-220076",
-      "email": "brabantgolf@hetnet.nl"
+      "email": "brabantgolf@hetnet.nl",
+      "lat": 51.59614,
+      "lon": 4.91086
     },
     {
       "id": 76,
@@ -857,7 +1007,9 @@
       "postalCode": "3248 LA",
       "city": "Melissant",
       "phone": "0187-605060",
-      "email": "info@catharinenburg.nl"
+      "email": "info@catharinenburg.nl",
+      "lat": 51.77354,
+      "lon": 4.05752
     },
     {
       "id": 77,
@@ -870,7 +1022,9 @@
       "postalCode": "9646 DS",
       "city": "Veendam",
       "phone": "0598-625272",
-      "email": "info@gcdecompagnie.nl"
+      "email": "info@gcdecompagnie.nl",
+      "lat": 53.11569,
+      "lon": 6.84393
     },
     {
       "id": 78,
@@ -882,7 +1036,9 @@
       "postalCode": "2616 LA",
       "city": "Delft",
       "phone": "015-2131116",
-      "email": "secretarisgolf@concordiadelft.nl"
+      "email": "secretarisgolf@concordiadelft.nl",
+      "lat": 52.03059,
+      "lon": 4.37243
     },
     {
       "id": 79,
@@ -894,7 +1050,9 @@
       "postalCode": "6006 VR",
       "city": "Weert",
       "phone": "0495-518438",
-      "email": "info@domeinlaurabos.com"
+      "email": "info@domeinlaurabos.com",
+      "lat": 51.22259,
+      "lon": 5.64411
     },
     {
       "id": 80,
@@ -906,7 +1064,9 @@
       "postalCode": "2636 HZ",
       "city": "Schipluiden",
       "phone": "015-3807911",
-      "email": "info@delflandgolf.nl"
+      "email": "info@delflandgolf.nl",
+      "lat": 51.97914,
+      "lon": 4.32817
     },
     {
       "id": 81,
@@ -918,7 +1078,9 @@
       "postalCode": "3941 XK",
       "city": "Doorn",
       "phone": "06-27436261",
-      "email": "secretariaat@doornsegolfclub.nl"
+      "email": "secretariaat@doornsegolfclub.nl",
+      "lat": 52.04258,
+      "lon": 5.32918
     },
     {
       "id": 82,
@@ -930,7 +1092,9 @@
       "postalCode": "9489 TH",
       "city": "Zeijerveen",
       "phone": "0592-379680",
-      "email": "info@dgcc.nl"
+      "email": "info@dgcc.nl",
+      "lat": 53.01762,
+      "lon": 6.52863
     },
     {
       "id": 83,
@@ -942,7 +1106,9 @@
       "postalCode": "8305 AN",
       "city": "Emmeloord",
       "phone": "0527-621477",
-      "email": "info@golfclub-emmeloord.nl"
+      "email": "info@golfclub-emmeloord.nl",
+      "lat": 52.73946,
+      "lon": 5.78077
     },
     {
       "id": 84,
@@ -954,7 +1120,9 @@
       "postalCode": "2203 LB",
       "city": "Noordwijk",
       "phone": "071-3646543",
-      "email": "info@golfcentrumnoordwijk.nl"
+      "email": "info@golfcentrumnoordwijk.nl",
+      "lat": 52.22791,
+      "lon": 4.46575
     },
     {
       "id": 85,
@@ -967,7 +1135,9 @@
       "postalCode": "5966 RM",
       "city": "America",
       "phone": "077-4649070",
-      "email": "info@golfbaandegolfhorst.nl"
+      "email": "info@golfbaandegolfhorst.nl",
+      "lat": 51.4265,
+      "lon": 5.96824
     },
     {
       "id": 86,
@@ -979,7 +1149,9 @@
       "postalCode": "4311 NA",
       "city": "Bruinisse",
       "phone": "0111-482650",
-      "email": "golfclub@grevelingenhout.nl"
+      "email": "golfclub@grevelingenhout.nl",
+      "lat": 51.66984,
+      "lon": 4.06191
     },
     {
       "id": 87,
@@ -992,7 +1164,9 @@
       "postalCode": "4847 DG",
       "city": "Teteringen",
       "phone": "076-5783950",
-      "email": "info@dehaenen.nl"
+      "email": "info@dehaenen.nl",
+      "lat": 51.61597,
+      "lon": 4.83433
     },
     {
       "id": 88,
@@ -1004,7 +1178,9 @@
       "postalCode": "6075 CD",
       "city": "Herkenbosch",
       "phone": "0475-529529",
-      "email": "info@deherkenbosche.nl"
+      "email": "info@deherkenbosche.nl",
+      "lat": 51.17094,
+      "lon": 6.06231
     },
     {
       "id": 89,
@@ -1016,7 +1192,9 @@
       "postalCode": "2911 BC",
       "city": "Nieuwerkerk aan den IJssel",
       "phone": "0180-317188",
-      "email": "info@hitland.nl"
+      "email": "info@hitland.nl",
+      "lat": 51.9474,
+      "lon": 4.61304
     },
     {
       "id": 90,
@@ -1028,7 +1206,9 @@
       "postalCode": "7735 KP",
       "city": "Arriën",
       "phone": "0529-455999",
-      "email": "info@hoogegraven.nl"
+      "email": "info@hoogegraven.nl",
+      "lat": 52.54234,
+      "lon": 6.44711
     },
     {
       "id": 91,
@@ -1041,7 +1221,9 @@
       "postalCode": "4131 NZ",
       "city": "Vianen",
       "phone": "0347-345160",
-      "email": "info@golfbaandekroonprins.nl"
+      "email": "info@golfbaandekroonprins.nl",
+      "lat": 51.97172,
+      "lon": 5.08137
     },
     {
       "id": 92,
@@ -1054,7 +1236,9 @@
       "postalCode": "7587 NM",
       "city": "De Lutte",
       "phone": "0541-551567",
-      "email": "info@kruisselt.nl"
+      "email": "info@kruisselt.nl",
+      "lat": 52.31908,
+      "lon": 6.96704
     },
     {
       "id": 93,
@@ -1066,7 +1250,9 @@
       "postalCode": "4904 SW",
       "city": "Oosterhout",
       "phone": "076-5795666",
-      "email": "contact@landgoedbergvliet.nl"
+      "email": "contact@landgoedbergvliet.nl",
+      "lat": 51.6355,
+      "lon": 4.79484
     },
     {
       "id": 94,
@@ -1078,7 +1264,9 @@
       "postalCode": "5735 SP",
       "city": "Aarle-Rixtel",
       "phone": "0492-550871",
-      "email": "info@landgoeddenheikant.nl"
+      "email": "info@landgoeddenheikant.nl",
+      "lat": 51.51229,
+      "lon": 5.6825
     },
     {
       "id": 95,
@@ -1090,7 +1278,9 @@
       "postalCode": "4225 PE",
       "city": "Noordeloos",
       "phone": "0183-589524",
-      "email": "info@golfbaannoordeloos.nl"
+      "email": "info@golfbaannoordeloos.nl",
+      "lat": 51.89802,
+      "lon": 4.92728
     },
     {
       "id": 96,
@@ -1102,7 +1292,9 @@
       "postalCode": "5346 JG",
       "city": "Oss",
       "phone": "0412-690217",
-      "email": "info@oijensezij.nl"
+      "email": "info@oijensezij.nl",
+      "lat": 51.78417,
+      "lon": 5.51824
     },
     {
       "id": 97,
@@ -1115,7 +1307,9 @@
       "postalCode": "4903 RN",
       "city": "Oosterhout",
       "phone": "0162-458759",
-      "email": "info@ogcgolf.nl"
+      "email": "info@ogcgolf.nl",
+      "lat": 51.6212,
+      "lon": 4.8694
     },
     {
       "id": 98,
@@ -1127,7 +1321,9 @@
       "postalCode": "5124 PX",
       "city": "Molenschot",
       "phone": "0161-431811",
-      "email": "golfclub@princenbosch.nl"
+      "email": "golfclub@princenbosch.nl",
+      "lat": 51.54806,
+      "lon": 4.8734
     },
     {
       "id": 99,
@@ -1139,7 +1335,9 @@
       "postalCode": "5032 VC",
       "city": "Tilburg",
       "phone": "013-4628200",
-      "email": "receptie@prisedeaugolf.nl"
+      "email": "receptie@prisedeaugolf.nl",
+      "lat": 51.54932,
+      "lon": 4.99465
     },
     {
       "id": 100,
@@ -1151,7 +1349,9 @@
       "postalCode": "3045 PM",
       "city": "Rotterdam",
       "phone": "010-4188848",
-      "email": "info@seve.nl"
+      "email": "info@seve.nl",
+      "lat": 51.94379,
+      "lon": 4.46167
     },
     {
       "id": 101,
@@ -1163,7 +1363,9 @@
       "postalCode": "3768 MN",
       "city": "Soest",
       "phone": "035-5880005",
-      "email": "info@golfparksoestduinen.nl"
+      "email": "info@golfparksoestduinen.nl",
+      "lat": 52.14192,
+      "lon": 5.29175
     },
     {
       "id": 102,
@@ -1175,7 +1377,9 @@
       "postalCode": "1222 AA",
       "city": "Hilversum",
       "phone": "035-6857328",
-      "email": "info@golfparkspandersbosch.nl"
+      "email": "info@golfparkspandersbosch.nl",
+      "lat": 52.2555,
+      "lon": 5.17184
     },
     {
       "id": 103,
@@ -1188,7 +1392,9 @@
       "postalCode": "5712 PC",
       "city": "Someren",
       "phone": "0493-494422",
-      "email": "info@golfbaandeswinkelsche.nl"
+      "email": "info@golfbaandeswinkelsche.nl",
+      "lat": 51.37381,
+      "lon": 5.66808
     },
     {
       "id": 104,
@@ -1200,7 +1406,9 @@
       "postalCode": "2161 GH",
       "city": "Lisse",
       "phone": "06-51717674",
-      "email": "info@golfbaanterspecke.nl"
+      "email": "info@golfbaanterspecke.nl",
+      "lat": 52.25739,
+      "lon": 4.5405
     },
     {
       "id": 105,
@@ -1212,7 +1420,9 @@
       "postalCode": "7481 VB",
       "city": "Haaksbergen",
       "phone": "053-7400142",
-      "email": "info@twentsegolfpark.nl"
+      "email": "info@twentsegolfpark.nl",
+      "lat": 52.13999,
+      "lon": 6.72959
     },
     {
       "id": 106,
@@ -1224,7 +1434,9 @@
       "postalCode": "1424 NX",
       "city": "Uithoorn",
       "phone": "06-51890210",
-      "email": "info@golfcenteruithoorn.nl"
+      "email": "info@golfcenteruithoorn.nl",
+      "lat": 52.24534,
+      "lon": 4.79968
     },
     {
       "id": 107,
@@ -1236,7 +1448,9 @@
       "postalCode": "5262 LV",
       "city": "Vught",
       "phone": "0411-602304",
-      "email": "secretariaat@golfclubvught.nl"
+      "email": "secretariaat@golfclubvught.nl",
+      "lat": 51.62911,
+      "lon": 5.27136
     },
     {
       "id": 108,
@@ -1249,7 +1463,9 @@
       "postalCode": "2253 CD",
       "city": "Voorschoten",
       "phone": "071-5614848",
-      "email": "hetwedde@sportfondsen.nl"
+      "email": "hetwedde@sportfondsen.nl",
+      "lat": 52.13913,
+      "lon": 4.45193
     },
     {
       "id": 109,
@@ -1261,7 +1477,9 @@
       "postalCode": "2691 GH",
       "city": "'s-Gravenzande",
       "phone": "06-19152595",
-      "email": "info@golfclubwestland.nl"
+      "email": "info@golfclubwestland.nl",
+      "lat": 51.99417,
+      "lon": 4.17379
     },
     {
       "id": 110,
@@ -1273,7 +1491,9 @@
       "postalCode": "3648 NM",
       "city": "Wilnis",
       "phone": "0297-281143",
-      "email": "golf@golfparkwilnis.nl"
+      "email": "golf@golfparkwilnis.nl",
+      "lat": 52.1794,
+      "lon": 4.8839
     },
     {
       "id": 111,
@@ -1286,7 +1506,9 @@
       "postalCode": "5725 TN",
       "city": "Heusden (Asten)",
       "phone": "0493-560462",
-      "email": "info@golfbaanhetwoold.nl"
+      "email": "info@golfbaanhetwoold.nl",
+      "lat": 51.36529,
+      "lon": 5.77415
     },
     {
       "id": 112,
@@ -1298,7 +1520,9 @@
       "postalCode": "2403 NB",
       "city": "Alphen aan den Rijn",
       "phone": "0172-445441",
-      "email": "secretariaat@zeegersloot.nl"
+      "email": "secretariaat@zeegersloot.nl",
+      "lat": 52.14419,
+      "lon": 4.69711
     },
     {
       "id": 113,
@@ -1311,7 +1535,9 @@
       "postalCode": "7255 NR",
       "city": "Hengelo (Gelderland)",
       "phone": "0575-467533",
-      "email": "info@gczelle.nl"
+      "email": "info@gczelle.nl",
+      "lat": 52.05471,
+      "lon": 6.38793
     },
     {
       "id": 114,

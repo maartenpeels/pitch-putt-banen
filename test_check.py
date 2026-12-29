@@ -27,6 +27,8 @@ class CheckTest(unittest.TestCase):
             email="info@voorbeeld.nl",
             access="permit",
             closed=True,
+            lat=52.1,
+            lon=5,
             landscape={"background": "dunes", "water": False},
         )
         self.assertEqual(problems(full), [])
@@ -52,6 +54,13 @@ class CheckTest(unittest.TestCase):
             course(kind="golf"),
             {"id": 1, "name": "Course", "holes": 9},
             course(access="free"),
+            course(lat=52.1),
+            course(lon=5.2),
+            course(lat="52.1", lon=5.2),
+            course(lat=52.1, lon=True),
+            course(lat=52.1, lon=None),
+            course(lat=5.2, lon=5.2),
+            course(lat=52.1, lon=52.1),
             course(landscape="dunes"),
             course(landscape={"background": "sea"}),
             course(landscape={"water": 0}),
